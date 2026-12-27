@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smooch 夾燈團購</title>
+<meta name="description" content="日本銀色夾燈 NT$990，加購 LED 燈泡合購折 100。12/29 收單。">
+<meta property="og:title" content="Smooch 夾燈團購"><meta property="og:description" content="日本銀色夾燈 NT$990，12/29 收單"><meta property="og:type" content="website"><meta property="og:url" content="https://ss91705-ai.github.io/clip-lamp/"><meta property="og:image" content="https://ss91705-ai.github.io/clip-lamp/og.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62,800&family=Inter:wght@400;500&family=Noto+Sans+TC:wght@400;500;900&display=swap">
+<style>
+:root{color-scheme:light;--ink:#0a0a0a;--ice:#c9e2ff;--red:#e3200f;--g:16px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.6 Inter,"Noto Sans TC",sans-serif;overflow-x:clip}
+img{display:block}p,h1,h2,h3,figure,dl,dd{margin:0}
+.hl{font:800 42vw/.8 Archivo,Impact,sans-serif;font-stretch:62%;letter-spacing:-.045em;text-transform:uppercase}.hl span{display:block;white-space:nowrap;width:max-content}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#bar{position:fixed;z-index:9;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 var(--g);background:var(--ice);color:var(--ink);font-weight:500;font-size:15px;transition:opacity .3s}#bar.off{opacity:0;pointer-events:none}
+#bar a,#bar button{min-height:44px;display:flex;align-items:center;border:0;background:none;color:inherit;font:inherit;padding:0;text-decoration:none;cursor:pointer}
+.s{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#8a8780}.s img{width:100%;height:100%;object-fit:cover}
+.s .hl{position:absolute;left:12px;color:var(--ice)}.red .hl{color:var(--red)}.b .hl{bottom:16px}.t .hl{top:60px}
+.dim{position:absolute;inset:0;opacity:0;transition:opacity .5s;background:radial-gradient(circle at var(--lx,50%) var(--ly,45%),rgba(255,196,110,.16) 0,rgba(10,6,12,.3) 24vmax,rgba(6,5,10,.93) 52vmax)}.night .dim{opacity:1}@media(max-width:799px){.mir img{position:absolute;top:-26%;height:126%}}@media(min-width:800px){.s img{object-position:50% var(--wy)!important}.board .hl{top:auto;bottom:16px;color:var(--red)}.win .hl{color:var(--red)}}.night .red .hl{color:#ff4a37}
+</style>
+<nav id="bar"><a href="https://smooch.tw" target="_blank" rel="noopener">smooch</a><button type="button" id="sw" aria-pressed="false">Lights off</button><a href="#price">Order</a></nav>
+<main>
+<section class="s ice b" data-x="62" data-y="44" data-k="60"><img src="chair.jpg" style="object-position:83% 50%;--wy:40%" alt="銀色夾燈夾在木窗框上，亮著，照向一張橘棕色單椅"><i class="dim"></i><h1 class="hl"><span>After</span><span>dark</span></h1></section>
+<section class="s red b mir" data-x="66" data-y="46" data-k="64"><img src="mirror.jpg" style="object-position:100% 50%;--wy:42%" alt="夾燈在弧形鏡子旁，夾在牆面木掛鉤上" loading=lazy><i class="dim"></i><h2 class="hl"><span>Look</span><span>at me</span></h2></section>
+<section class="s ice b" data-x="33" data-y="45" data-k="67"><img src="books.jpg" style="object-position:55% 50%;--wy:53%" alt="夾燈夾在書櫃側板，朝向一排書" loading=lazy><i class="dim"></i><h2 class="hl"><span>One more</span><span>page</span></h2></section>
+<section class="s ice b win" data-x="54" data-y="36" data-k="50"><img src="window.jpg" style="object-position:71% 50%;--wy:22%" alt="夾燈夾在木窗框上，透明電線垂下" loading=lazy><i class="dim"></i><h2 class="hl"><span>Stay</span><span>in</span></h2></section>
+<section class="s red b" data-x="55" data-y="38" data-k="47"><img src="clock.jpg" style="object-position:47% 50%;--wy:14%" alt="夾燈夾在白色層架側板，下方是一座時鐘" loading=lazy><i class="dim"></i><h2 class="hl"><span>3:46 am</span></h2></section>
+<section class="s ice t board" data-x="45" data-y="46" data-k="24"><img src="board.jpg" style="object-position:67% 50%;--wy:36%" alt="夾燈夾在白色桌板邊緣的近照" loading=lazy><i class="dim"></i><h2 class="hl"><span>Work late</span></h2></section>
+<section class="s ice t" data-x="30" data-y="75" data-k="49"><img src="shelf.jpg" style="object-position:24% 50%;--wy:88%" alt="夾燈夾在金屬層架邊緣，旁邊堆著紙箱" loading=lazy><i class="dim"></i><h2 class="hl"><span>Night</span><span>shift</span></h2></section>
+
+<style>
+#last{position:relative;height:100svh;min-height:500px;overflow:hidden;background:var(--ice)}#last .hl{position:absolute;left:12px;top:60px;color:var(--red)}
+#last img{position:absolute;width:min(108vw,84svh);left:54%;bottom:3svh;transform:translateX(-41%) rotate(var(--r,-10deg));transform-origin:62% 55%}
+@media(min-width:800px){#last img{left:72%;width:82svh}}.night #last{background:#0c0a10}
+</style>
+<section id="last"><h2 class="hl"><span>Take me</span><span>home</span></h2><img src="lamp.webp" alt="銀色夾燈側面去背圖"></section>
+</main>
+
+<style>
+#zh{margin-top:56px;border-top:1px solid;padding:14px var(--g) 0;letter-spacing:0;line-height:1.6}
+#zh h2{font-size:clamp(30px,8vw,56px);font-weight:500;line-height:1.1;letter-spacing:-.03em;margin-bottom:24px}
+#zh h3{font-size:16px;font-weight:500;margin:36px 0 6px}#zh ul{margin:0;padding-left:1.2em}#zh li{margin:4px 0}
+dl>div{display:grid;grid-template-columns:7em 1fr;gap:8px;border-top:1px solid #cfcfcf;padding:9px 0}dl{margin-top:28px}dt{font-weight:500}
+.blk{padding-bottom:64px}
+#zh{--line:#cfcfcf;--soft:#66625c;--bad:#b3261e}
+.price dl{margin-top:0}.price dd b{font-weight:500}.price dd small{display:block;font-size:14px;color:var(--soft)}
+#order ul{list-style:none;padding:0}
+.qrow{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid;padding:10px 0;font-weight:500}.qrow small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.stepper{display:flex;align-items:center;flex:none}.stepper button{width:44px;height:44px;border:0;background:none;color:inherit;font:400 24px/1 Inter,sans-serif;cursor:pointer}.stepper button:disabled{color:#b5b2ad;cursor:default}.stepper output{width:30px;text-align:center;font-size:18px}
+.fields{display:grid;gap:22px;margin-top:4px;border-top:1px solid;padding-top:18px}
+.field label,.ttl{display:block;font-weight:500}.hint{display:block;font-weight:400;font-size:14px;color:var(--soft);line-height:1.5}
+input[type=text],input[type=tel],textarea,select{display:block;width:100%;min-height:48px;margin-top:6px;padding:10px 12px;border:1px solid var(--line);border-radius:0;background:#fff;color:var(--ink);font:400 16px/1.5 Inter,"Noto Sans TC",sans-serif}
+select{appearance:none;-webkit-appearance:none;padding-right:30px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230a0a0a' stroke-width='1.5'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat calc(100% - 12px) 50%}select:disabled{color:var(--soft)}textarea{min-height:84px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:-1px}::placeholder{color:#74706a}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
+.err{display:none;color:var(--bad);font-size:14px;margin-top:4px}.bad .err{display:block}.bad input[type=text],.bad input[type=tel],.bad select{border-color:var(--bad)}
+.picked{margin-top:8px;font-size:14px;overflow-wrap:anywhere}.link{border:0;background:none;padding:10px 0;color:var(--soft);font:400 14px Inter,"Noto Sans TC",sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}a{color:inherit}
+.chk{display:grid;grid-template-columns:22px 1fr;gap:12px;cursor:pointer}.chk input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--ink)}.chk.bad{color:var(--bad)}
+.sum{margin-top:28px;border-top:1px solid;padding-top:10px}.kv{display:flex;justify-content:space-between;gap:16px;padding:3px 0}.kv span:first-child{color:var(--soft);flex:none}.kv span:last-child{text-align:right;overflow-wrap:anywhere}.kv.tot{font-weight:500;font-size:18px;align-items:baseline}.kv.tot span:first-child{color:var(--ink)}.kv.tot span:last-child{font-size:28px;letter-spacing:-.04em}
+.msg{color:var(--bad);min-height:28px;font-size:15px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;border:1px solid var(--ink);border-radius:0;background:var(--ink);color:#fff;font:500 18px Inter,"Noto Sans TC",sans-serif;text-decoration:none;cursor:pointer}.btn:disabled{opacity:.5}.btn.ghost{background:none;color:var(--ink)}
+.test{border:1px solid;padding:9px 12px;font-size:14px;margin-bottom:18px}
+#zh .card{border-top:1px solid;padding:14px 0 6px;margin-top:22px}#zh .card h3{margin:0 0 6px}.card ol{padding-left:1.3em;margin:0;display:grid;gap:10px}
+.bank div{display:flex;align-items:center;gap:10px;min-height:46px;border-bottom:1px solid var(--line)}.bank span{color:var(--soft);width:36px;flex:none}.bank b{font-weight:500;flex:1}.copy{border:1px solid;background:none;color:inherit;font:400 14px Inter,"Noto Sans TC",sans-serif;min-height:36px;padding:0 12px;cursor:pointer}
+dialog{width:min(420px,calc(100% - 40px));margin:auto;padding:24px 20px;border:0;background:#fff;color:var(--ink);letter-spacing:0;line-height:1.6}dialog::backdrop{background:rgba(10,10,10,.6)}dialog h3{font-size:19px;font-weight:500}dialog .big{font-size:28px;letter-spacing:-.04em;line-height:1.3;margin:12px 0;overflow-wrap:anywhere}dialog a{display:inline-block;padding:10px 0}dialog .btn{margin-top:10px}
+[hidden]{display:none!important}
+@media(min-width:800px){.blk{display:grid;grid-template-columns:1fr 1fr;gap:12px}dl{margin-top:36px}}
+</style>
+<section id="zh">
+<style>
+#zh #info{padding-bottom:0;display:block}
+.lead{font:900 clamp(34px,9.6vw,72px)/1.12 "Noto Sans TC",sans-serif;letter-spacing:-.05em;margin:26px 0 12px}
+.nums{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid;margin-top:32px}.nums div{padding:12px 0 18px;border-bottom:1px solid var(--line)}.nums div:nth-child(3){padding-left:16px;border-left:1px solid var(--line)}
+.nums b{display:block;font:800 clamp(56px,16.5vw,120px)/.86 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.04em;margin-top:8px}.nums b small{font-size:.42em;letter-spacing:-.01em;margin-left:.08em}.nums .w{grid-column:1/-1;padding-left:0!important;border-left:0!important}.nums .w b{font-size:clamp(56px,17.5vw,150px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{border:1px solid;border-radius:99px;padding:5px 13px;font-size:15px}
+.bulb{background:#0c0a10;color:#fff;margin:56px calc(var(--g)*-1) 0;padding:44px var(--g) 48px}.bulb .lead{margin:0 0 10px}.bulb p{max-width:32em}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}.vs div{text-align:center}.vs i{display:block;width:62%;aspect-ratio:1;border-radius:50%;margin:0 auto 22px;background:radial-gradient(circle,#fff6df 0 34%,#ffd890 62%,#ffb74a);box-shadow:0 0 50px 8px rgba(255,184,84,.42)}
+.vs b{display:block;font:800 clamp(58px,17vw,120px)/.86 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.04em;margin:8px 0 10px}.vs .n b{color:#ffc766}.vs u{display:block;height:10px;background:#3a363f;text-decoration:none;margin-top:12px}.vs u::after{content:"";display:block;height:100%;width:var(--w);background:#fff}.vs .n u::after{background:#ffc766}.vs small{font-size:14px;color:#d8d3dc}
+.bulb .tags{margin-top:28px}
+.can{padding:56px 0}.can .lead{margin:0}.can ol{list-style:none;margin:26px 0 0;padding:0!important;display:grid;grid-template-columns:1fr 1fr;gap:22px 16px}.can li{margin:0!important;font-weight:500}.can svg{display:block;width:100%;height:112px;margin-bottom:10px;background:#f1f1ef;color:var(--red)}.can li:first-child svg{background:var(--ice);color:var(--ink)}.can>p:last-child{margin-top:26px;font-size:15px}
+@media(min-width:800px){#top{display:grid;grid-template-columns:1fr 1fr;gap:32px}.vs{max-width:760px}.vs i{width:44%}.can ol{grid-template-columns:repeat(4,1fr)}}
+</style>
+<div class="blk" id="info">
+<div id="top"><figure><img src="front.jpg" alt="夾燈正面，可見燈泡與燈罩內側標籤"></figure><div>
+<p class="lead">不用鑽牆，<br>也不佔桌面。</p>
+<p>鬆開黑色旋鈕就能轉燈頭，開關在電線上。</p>
+<div class="nums"><div class="w"><span>寬 × 高 × 深</span><b>12.1×18×11<small>cm</small></b></div>
+<div><span>重量</span><b>420<small>g</small></b></div><div><span>電線長度</span><b>1.8<small>m</small></b></div></div>
+<div class="tags"><span>夾口 30 mm</span><span>銀色金屬</span><span>黑色收邊</span><span>E17 燈座</span><span>100V，台灣也適用</span><span>日本マクサー電機</span></div></div></div>
+<div class="bulb"><p class="lead">亮度相近，<br>省電很多。</p><p>原廠附的 40W 燈泡比較耗電，也比較燙。我們另外挑了一款暖黃光 LED，想換可以加購。</p>
+<div class="vs"><div><i></i><span>內附燈泡</span><b>40W</b><small>耗電量</small><u style="--w:100%"></u></div><div class="n"><i></i><span>加購 LED</span><b>3.3W</b><small>耗電量</small><u style="--w:8.25%"></u></div></div>
+<div class="tags"><span>亮度相當於 40W 白熾燈泡</span><span>2700K 暖黃光</span><span>E17，直接可裝</span><span>100V，台灣也適用</span></div></div>
+<div class="can"><p class="lead">夾哪裡才穩？</p><ol>
+<li><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M12 48h62v13H12z"/><path d="M56 41h40v27H56"/><path d="M80 20l8 8 16-18"/></svg>可以：平整的板材</li>
+<li><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><circle cx="46" cy="44" r="20" stroke="#0a0a0a"/><path d="M84 12l22 22M106 12L84 34"/></svg>不行：圓管、圓桿</li>
+<li><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M14 24h54M14 42h54v24H14z" stroke="#0a0a0a"/><path d="M84 12l22 22M106 12L84 34"/></svg>不行：太薄或太厚</li>
+<li><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M10 48h52v13H10z" stroke="#0a0a0a"/><path d="M57 41h30v27H57" stroke="#0a0a0a"/><path d="M84 6l22 22M106 6L84 28"/></svg>不行：只夾到一點邊緣</li></ol>
+<p>燈泡會發燙，點燈中和剛關燈時請勿觸摸。限室內使用。頁面照片為情境示意，掛鉤與網架的照片請勿照樣夾。</p></div>
+</div>
+<div class="blk price" id="price"><h2>價格與運送</h2><div><dl>
+<div><dt>夾燈</dt><dd><b data-p="lamp"></b><small>附原廠 40W 燈泡</small></dd></div>
+<div><dt>LED 燈泡</dt><dd><b data-p="bulb"></b><small>3.3W，2700K 暖黃光</small></dd></div>
+<div><dt>合購</dt><dd><b id="pSet"></b><small id="pSetNote"></small></dd></div>
+<div><dt>運送方式</dt><dd id="pShip"></dd></div>
+<div><dt>收單日</dt><dd id="pDead"></dd></div>
+<div><dt>到貨日</dt><dd id="pLead"></dd></div>
+</dl></div></div>
+<div class="blk" id="order"><h2 id="orderTitle">我要下單</h2><div>
+    <form id="form" novalidate>
+      <p class="test" id="test1" hidden>預覽版：可以試填，訂單不會真的送出。</p>
+      <div class="qrow"><div>夾燈<small data-p="lamp"></small></div><div class="stepper"><button type="button" data-k="lamp" data-d="-1" aria-label="減少夾燈">−</button><output id="q-lamp" aria-live="polite">1</output><button type="button" data-k="lamp" data-d="1" aria-label="增加夾燈">+</button></div></div>
+      <div class="qrow"><div>LED 燈泡<small data-p="bulb"></small></div><div class="stepper"><button type="button" data-k="bulb" data-d="-1" aria-label="減少燈泡">−</button><output id="q-bulb" aria-live="polite">0</output><button type="button" data-k="bulb" data-d="1" aria-label="增加燈泡">+</button></div></div>
+
+      <div class="fields">
+        <div class="field" id="f-name"><label for="name">收件人姓名<span class="hint">請填真實姓名，取貨需核對</span></label><input type="text" id="name" autocomplete="name"><p class="err">請填寫收件人姓名</p></div>
+        <div class="field" id="f-phone"><label for="phone">手機號碼</label><input type="tel" id="phone" inputmode="numeric" autocomplete="tel" placeholder="09xxxxxxxx"><p class="err">請填寫 09 開頭的 10 碼手機號碼</p></div>
+        <div class="field" id="f-ig"><label for="ig">IG 帳號<span class="hint">訂單和出貨都用這個帳號聯絡。請填你平常會看訊息的帳號，不要填小號。</span></label><input type="text" id="ig" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="@your_ig"><p class="err">請填寫正確的 IG 帳號（只會有英文、數字、底線和句點）</p><p class="picked" id="igPeek" hidden>你填的是 <b id="igPeekName"></b><br><a id="igPeekLink" target="_blank" rel="noopener">點開看看是不是你的帳號</a></p></div>
+
+        <div id="picker">
+          <p class="ttl">7-11 取貨門市<span class="hint">選好門市會自動帶入店號</span></p>
+          <div class="two">
+            <select id="selCity" aria-label="縣市"><option value="">縣市</option></select>
+            <select id="selTown" aria-label="行政區" disabled><option value="">行政區</option></select>
+          </div>
+          <input type="text" id="filter" aria-label="篩選門市" placeholder="輸入門市名稱或路名篩選（選填）" hidden>
+          <select id="selStore" aria-label="門市" disabled><option value="">先選縣市與行政區</option></select>
+          <p class="picked" id="picked" hidden></p>
+          <p class="err">請選擇取貨門市</p>
+          <button type="button" class="link" id="toManual">找不到門市？改成手動填寫</button>
+        </div>
+        <div id="manual" hidden>
+          <p class="pmsg" id="pmsg"></p>
+          <div class="two">
+            <div class="field" id="f-store"><label for="store">7-11 門市名稱</label><input type="text" id="store" placeholder="例：文心門市"><p class="err">請填寫門市名稱</p></div>
+            <div class="field" id="f-storeId"><label for="storeId">門市店號</label><input type="text" id="storeId" inputmode="numeric" maxlength="6" placeholder="6 碼數字"><p class="err">店號為 6 碼數字</p></div>
+          </div>
+          <a class="link" href="https://emap.pcsc.com.tw/" target="_blank" rel="noopener">查詢 7-11 店號</a>　<button type="button" class="link" id="toPicker">改回選單</button>
+        </div>
+
+        <div class="field"><label for="note">備註<span class="hint">選填</span></label><textarea id="note"></textarea></div>
+        <label class="chk" id="c-agree"><input type="checkbox" id="agree"><span>我了解這是團購預購商品，下單後不棄單，並會依指示完成付款。</span></label>
+      </div>
+
+      <div class="sum" id="sum"></div>
+      <p class="msg" id="msg" role="alert"></p>
+      <button class="btn" id="submit" type="submit">送出訂單</button>
+    </form>
+
+    <p id="closed" hidden>這一團已經收單了，謝謝大家。有問題歡迎私訊 IG <a data-ig></a>。</p>
+
+    <div id="done" hidden>
+      <p class="test" id="test2" hidden>預覽版：這筆訂單沒有真的送出，請勿匯款。</p>
+      <p>請截圖保存這個畫面，並完成下方付款步驟。</p>
+      <div class="card"><h3>訂購內容</h3><div id="rItems"></div></div>
+      <div class="card"><h3>取貨資訊</h3><div id="rShip"></div></div>
+      <div class="card"><h3>付款方式</h3>
+        <ol>
+          <li>匯款到以下帳戶，備註填「<b id="memo"></b>」。
+            <div class="bank">
+              <div><span>銀行</span><b id="bName"></b></div>
+              <div><span>帳號</span><b id="bAcc"></b><button type="button" class="copy" id="cpAcc">複製</button></div>
+              <div><span>金額</span><b id="bAmt"></b><button type="button" class="copy" id="cpAmt">複製</button></div>
+            </div></li>
+          <li>匯款後私訊 IG <a data-ig></a>，附上帳號末五碼和這個畫面的截圖，完成對帳。</li>
+        </ol>
+      </div>
+      <a class="btn" id="dm" target="_blank" rel="noopener">私訊 IG</a>
+    </div>
+  </div></div></section>
+
+<style>
+#zh{position:relative;margin:0;border:0;background:#fff;padding:56px var(--g) 0}#zh h2{font:900 clamp(44px,13vw,104px)/1 "Noto Sans TC",sans-serif;letter-spacing:-.06em}
+#info figure img{width:100%}#price{background:var(--ice);margin:0 calc(var(--g)*-1);padding:48px var(--g) 56px;--line:#0a0a0a}#price dl>div{border-color:var(--ink)}#price dd b{font:800 34px/1 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.02em}#price .hint,#price small{color:#28323d}#order{padding-top:56px}
+.btn{background:var(--red);border-color:var(--red);font-weight:500}.btn.ghost{border-color:var(--ink)}
+footer{display:flex;justify-content:space-between;padding:20px var(--g);font-size:14px;background:#fff}footer a{color:inherit}
+</style>
+<footer><span>Smooch Home</span><span>@smooch_home</span></footer>
+<dialog id="igDlg" aria-labelledby="igDlgT">
+  <h3 id="igDlgT">再確認一次你的 IG</h3>
+  <p class="big" id="igDlgName"></p>
+  <p>這是你平常會看訊息的帳號嗎？填錯或填到小號，我們會聯絡不到你。</p>
+  <a id="igDlgLink" target="_blank" rel="noopener">點開這個帳號核對</a>
+  <button type="button" class="btn" id="igYes">正確，送出訂單</button>
+  <button type="button" class="btn ghost" id="igNo">不對，回去修改</button>
+</dialog>
+<script>{
+const R=document.documentElement,secs=[...document.querySelectorAll('.s')],bigs=[...document.querySelectorAll('.hl')],bar=document.getElementById('bar'),zh=document.getElementById('zh'),last=document.getElementById('last'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// 大字撐滿螢幕寬；燈光位置跟著照片裁切走
+function fit(){const W=R.clientWidth,H=innerHeight;
+ for(const h of bigs){h.style.fontSize='100px';const n=h.children.length,w=Math.max(...[...h.children].map(s=>s.offsetWidth));h.style.fontSize=Math.min((W-24)/w*100,H*(W>799?(n>1?.44:.27):.52)/n/.8)+'px'}
+ for(const s of secs){const m=s.querySelector('img');if(!m.naturalWidth)continue;const w=m.clientWidth,h=m.clientHeight,k=Math.max(w/m.naturalWidth,h/m.naturalHeight),iw=m.naturalWidth*k,ih=m.naturalHeight*k,o=getComputedStyle(m).objectPosition.split(' '),p=parseFloat(o[0])/100,py=parseFloat(o[1])/100;
+  s.style.setProperty('--lx',(w-iw)*p+iw*s.dataset.x/100+'px');s.style.setProperty('--ly',m.offsetTop+(h-ih)*py+ih*s.dataset.y/100+'px');
+  // 手機：標題高度不超過燈和吊牌留下的空間
+  if(W<800){const t=s.querySelector('.hl'),e=m.offsetTop+(h-ih)*py+ih*s.dataset.k/100,room=s.classList.contains('b')?s.clientHeight-e-28:e-72,fs=parseFloat(t.style.fontSize);t.style.fontSize=Math.max(44,Math.min(fs,room/t.children.length/.8))+'px'}}
+ {const im=last.querySelector('img'),t=last.querySelector('.hl');im.style.width=W<800?Math.min(W*1.08,(last.clientHeight-t.offsetTop-t.offsetHeight)*.93)+'px':''}
+ move()}
+let q=0;function move(){q=0;const H=innerHeight;bar.classList.toggle('off',zh.getBoundingClientRect().top<60);
+ if(still)return;
+ secs.forEach((s,i)=>{const nx=(secs[i+1]||last).getBoundingClientRect().top,own=s.getBoundingClientRect().top,e=Math.max(0,Math.min(1,own/H)),o=Math.max(0,Math.min(1,1-nx/H));
+  [...s.querySelectorAll('.hl span')].forEach((l,j)=>l.style.transform=`translateX(${(j%2?-1:1)*(e*38-o*16)}%)`);s.querySelector('img').style.transform=`scale(${1+o*.1})`});
+ const t=Math.max(-1,Math.min(1,last.getBoundingClientRect().top/H));last.style.setProperty('--r',(-10-t*22)+'deg')}
+addEventListener('scroll',()=>{q||(q=requestAnimationFrame(move))},{passive:true});addEventListener('resize',fit);
+document.querySelectorAll('.s img').forEach(m=>m.addEventListener('load',fit));document.fonts&&document.fonts.ready.then(fit);fit();
+const sw=document.getElementById('sw');sw.onclick=()=>{const n=document.body.classList.toggle('night');sw.textContent=n?'Lights on':'Lights off';sw.setAttribute('aria-pressed',n)};
+}</script>
+<script>
+// ===== 團購設定：要改價格、運費、截止日，改這裡就好 =====
+window.SHOP = {
+  price: { lamp: 990, bulb: 390 },
+  setOff: 100,          // 夾燈＋燈泡 每組折抵
+  shipping: 60,         // 7-11 交貨便運費（每筆訂單）
+  maxQty: 10,
+  deadline: '2026-12-29T23:59:59+08:00',  // 收單時間（台灣時間）
+  leadText: '大約 1 月中。因遇到日本新年假期，到貨後會依序寄出。',
+  campaign: 'clip-lamp', // 訂單試算表「團購清單」裡的代號
+  sheetUrl: 'https://script.google.com/macros/s/AKfycby9VIk7DxDsiO_V4OWP8RuhNOahBrlCxTB4PYt8o4520A5t27b4SWae3MEbF-xqTnnRRg/exec', // 訂單試算表的收單程式；留空 = 測試模式
+  storeUrl: 'https://script.google.com/macros/s/AKfycbwCQSc0FKIwEbsB362KTLHpkvaYfa3AEQ_1jqtXZERF-2I_VM5rGaBqqkJ5gVQ1lscpxQ/exec',
+  ig: 'smooch_home',
+  bank: { name: '彰化銀行（009）', account: '22005113364100', memo: '夾燈' }
+};
+</script>
+<script>
+(() => {
+const S = window.SHOP, $ = id => document.getElementById(id), $$ = s => document.querySelectorAll(s);
+const live = !!S.sheetUrl;
+const money = n => 'NT$' + n.toLocaleString('en-US');
+
+/* 頁面上的設定值 */
+$$('[data-p]').forEach(e => e.textContent = money(S.price[e.dataset.p]));
+$('pSet').textContent = money(S.price.lamp + S.price.bulb - S.setOff);
+$('pSetNote').textContent = `夾燈＋LED 燈泡，每組折 ${S.setOff} 元`;
+$('pShip').textContent = `7-11 交貨便，每筆訂單運費 ${S.shipping} 元`;
+$('pLead').textContent = S.leadText;
+$('pDead').textContent = '待公布';
+$$('[data-ig]').forEach(a => { a.href = `https://www.instagram.com/${S.ig}/`; a.target = '_blank'; a.rel = 'noopener'; a.textContent = '@' + S.ig; });
+$('dm').href = 'https://ig.me/m/' + S.ig;
+$('memo').textContent = S.bank.memo; $('bName').textContent = S.bank.name; $('bAcc').textContent = S.bank.account;
+$('test1').hidden = $('test2').hidden = live;
+
+const end = S.deadline ? new Date(S.deadline) : null;
+if (end) {
+  const f = o => end.toLocaleDateString('zh-TW', {timeZone:'Asia/Taipei', ...o});
+  const day = `${f({month:'numeric', day:'numeric'})}（${f({weekday:'narrow'})}）`;
+  $('pDead').textContent = `${day}${end.toLocaleTimeString('zh-TW', {timeZone:'Asia/Taipei', hour:'2-digit', minute:'2-digit', hour12:false})}`;
+}
+const isClosed = () => end && Date.now() > end.getTime();
+function closeCheck(){
+  if (!end || !$('done').hidden) return;
+  if (isClosed()) { $('form').hidden = true; $('closed').hidden = false; $('orderTitle').textContent = '已收單'; }
+  else setTimeout(closeCheck, 30000);
+}
+closeCheck();
+
+/* 數量與金額：夾燈和燈泡各買一個就自動折抵一組 */
+const qty = {lamp:1, bulb:0};
+const calc = () => { const list = qty.lamp * S.price.lamp + qty.bulb * S.price.bulb, off = Math.min(qty.lamp, qty.bulb) * S.setOff, ship = list ? S.shipping : 0; return {list, off, ship, total: list - off + ship}; };
+const kv = (a, b, c = '') => { const d = document.createElement('div'), x = document.createElement('span'), y = document.createElement('span'); d.className = 'kv ' + c; x.textContent = a; y.textContent = b; d.append(x, y); return d; };
+const rows = c => [kv('商品小計', money(c.list)), c.off && kv('合購折抵', '−' + money(c.off)), kv('7-11 運費', money(c.ship)), kv('應付金額', money(c.total), 'tot')].filter(Boolean);
+function render(){
+  for (const k in qty) $('q-' + k).textContent = qty[k];
+  $$('.stepper button').forEach(b => b.disabled = +b.dataset.d < 0 ? qty[b.dataset.k] <= 0 : qty[b.dataset.k] >= S.maxQty);
+  $('sum').replaceChildren(...rows(calc()));
+}
+$$('.stepper button').forEach(b => b.onclick = () => { const k = b.dataset.k; qty[k] = Math.min(S.maxQty, Math.max(0, qty[k] + +b.dataset.d)); $('msg').textContent = ''; render(); });
+render();
+
+/* ===== 7-11 門市選單 ===== */
+const TOWNS = {
+  "台北市":"中正區 大同區 中山區 松山區 大安區 萬華區 信義區 士林區 北投區 內湖區 南港區 文山區",
+  "新北市":"板橋區 三重區 中和區 永和區 新莊區 新店區 樹林區 鶯歌區 三峽區 淡水區 汐止區 瑞芳區 土城區 蘆洲區 五股區 泰山區 林口區 深坑區 石碇區 坪林區 三芝區 石門區 八里區 平溪區 雙溪區 貢寮區 金山區 萬里區 烏來區",
+  "基隆市":"仁愛區 信義區 中正區 中山區 安樂區 暖暖區 七堵區",
+  "桃園市":"桃園區 中壢區 大溪區 楊梅區 蘆竹區 大園區 龜山區 八德區 龍潭區 平鎮區 新屋區 觀音區 復興區",
+  "新竹市":"東區 北區 香山區",
+  "新竹縣":"竹北市 竹東鎮 新埔鎮 關西鎮 湖口鄉 新豐鄉 芎林鄉 橫山鄉 北埔鄉 寶山鄉 峨眉鄉 尖石鄉 五峰鄉",
+  "苗栗縣":"苗栗市 頭份市 竹南鎮 苑裡鎮 通霄鎮 後龍鎮 卓蘭鎮 大湖鄉 公館鄉 銅鑼鄉 南庄鄉 頭屋鄉 三義鄉 西湖鄉 造橋鄉 三灣鄉 獅潭鄉 泰安鄉",
+  "台中市":"中區 東區 南區 西區 北區 北屯區 西屯區 南屯區 太平區 大里區 霧峰區 烏日區 豐原區 后里區 石岡區 東勢區 和平區 新社區 潭子區 大雅區 神岡區 大肚區 沙鹿區 龍井區 梧棲區 清水區 大甲區 外埔區 大安區",
+  "彰化縣":"彰化市 員林市 鹿港鎮 和美鎮 溪湖鎮 田中鎮 北斗鎮 二林鎮 線西鄉 伸港鄉 福興鄉 秀水鄉 花壇鄉 芬園鄉 大村鄉 埔鹽鄉 埔心鄉 永靖鄉 社頭鄉 二水鄉 田尾鄉 埤頭鄉 芳苑鄉 大城鄉 竹塘鄉 溪州鄉",
+  "南投縣":"南投市 埔里鎮 草屯鎮 竹山鎮 集集鎮 名間鄉 鹿谷鄉 中寮鄉 魚池鄉 國姓鄉 水里鄉 信義鄉 仁愛鄉",
+  "雲林縣":"斗六市 斗南鎮 虎尾鎮 西螺鎮 土庫鎮 北港鎮 古坑鄉 大埤鄉 莿桐鄉 林內鄉 二崙鄉 崙背鄉 麥寮鄉 東勢鄉 褒忠鄉 台西鄉 元長鄉 四湖鄉 口湖鄉 水林鄉",
+  "嘉義市":"東區 西區",
+  "嘉義縣":"太保市 朴子市 布袋鎮 大林鎮 民雄鄉 溪口鄉 新港鄉 六腳鄉 東石鄉 義竹鄉 鹿草鄉 水上鄉 中埔鄉 竹崎鄉 梅山鄉 番路鄉 大埔鄉 阿里山鄉",
+  "台南市":"中西區 東區 南區 北區 安平區 安南區 永康區 歸仁區 新化區 左鎮區 玉井區 楠西區 南化區 仁德區 關廟區 龍崎區 官田區 麻豆區 佳里區 西港區 七股區 將軍區 學甲區 北門區 新營區 後壁區 白河區 東山區 六甲區 下營區 柳營區 鹽水區 善化區 大內區 山上區 新市區 安定區",
+  "高雄市":"新興區 前金區 苓雅區 鹽埕區 鼓山區 旗津區 前鎮區 三民區 楠梓區 小港區 左營區 仁武區 大社區 岡山區 路竹區 阿蓮區 田寮區 燕巢區 橋頭區 梓官區 彌陀區 永安區 湖內區 鳳山區 大寮區 林園區 鳥松區 大樹區 旗山區 美濃區 六龜區 內門區 杉林區 甲仙區 桃源區 那瑪夏區 茂林區 茄萣區",
+  "屏東縣":"屏東市 潮州鎮 東港鎮 恆春鎮 萬丹鄉 長治鄉 麟洛鄉 九如鄉 里港鄉 鹽埔鄉 高樹鄉 萬巒鄉 內埔鄉 竹田鄉 新埤鄉 枋寮鄉 新園鄉 崁頂鄉 林邊鄉 南州鄉 佳冬鄉 琉球鄉 車城鄉 滿州鄉 枋山鄉 三地門鄉 霧台鄉 瑪家鄉 泰武鄉 來義鄉 春日鄉 獅子鄉 牡丹鄉",
+  "宜蘭縣":"宜蘭市 羅東鎮 蘇澳鎮 頭城鎮 礁溪鄉 壯圍鄉 員山鄉 冬山鄉 五結鄉 三星鄉 大同鄉 南澳鄉",
+  "花蓮縣":"花蓮市 鳳林鎮 玉里鎮 新城鄉 吉安鄉 壽豐鄉 光復鄉 豐濱鄉 瑞穗鄉 富里鄉 秀林鄉 萬榮鄉 卓溪鄉",
+  "台東縣":"台東市 成功鎮 關山鎮 卑南鄉 鹿野鄉 池上鄉 東河鄉 長濱鄉 太麻里鄉 大武鄉 綠島鄉 海端鄉 延平鄉 金峰鄉 達仁鄉 蘭嶼鄉",
+  "澎湖縣":"馬公市 湖西鄉 白沙鄉 西嶼鄉 望安鄉 七美鄉",
+  "金門縣":"金城鎮 金湖鎮 金沙鎮 金寧鄉 烈嶼鄉 烏坵鄉",
+  "連江縣":"南竿鄉 北竿鄉 莒光鄉 東引鄉"
+};
+const cache = {};
+const api = q => fetch(S.storeUrl + '?' + new URLSearchParams(q)).then(r => r.json()).then(j => { if (!j.ok) throw new Error(j.error); return j; });
+const loadCity = c => cache[c] || (cache[c] = api({action:'city', city:c, towns:TOWNS[c].split(' ').join(',')}).then(j => j.towns || {}).catch(e => { delete cache[c]; throw e; }));
+async function getStores(city, town){
+  try { const t = await loadCity(city); if (t[town] && t[town].length) return t[town]; } catch (e) {}
+  return (await api({action:'stores', city, town})).stores || [];
+}
+let stores = [], picked = null, manual = false;
+const opt = (v, t) => new Option(t, v);
+Object.keys(TOWNS).forEach(c => $('selCity').add(opt(c, c)));
+function resetStore(t){ $('selStore').replaceChildren(opt('', t)); $('selStore').disabled = true; $('filter').hidden = true; $('filter').value = ''; $('picked').hidden = true; stores = []; picked = null; }
+$('selCity').onchange = () => {
+  const c = $('selCity').value, t = $('selTown');
+  t.replaceChildren(opt('', '行政區')); if (c) TOWNS[c].split(' ').forEach(x => t.add(opt(x, x)));
+  t.disabled = !c; resetStore('先選縣市與行政區');
+  if (c) loadCity(c).catch(() => {});
+};
+$('selTown').onchange = async () => {
+  const city = $('selCity').value, town = $('selTown').value, same = () => $('selCity').value === city && $('selTown').value === town;
+  if (!town) return resetStore('先選縣市與行政區');
+  resetStore('門市載入中…');
+  try {
+    const list = await getStores(city, town); if (!same()) return;
+    if (!list.length) return resetStore('這區查不到門市，請換區或手動填寫');
+    stores = list; fill(''); $('filter').hidden = list.length < 8;
+  } catch (e) {
+    if (!same()) return;
+    resetStore('門市載入失敗'); setManual(true, live ? '門市資料暫時載入不到，請先手動填寫。' : '預覽版載入不到門市資料，正式上線後會自動列出門市。');
+  }
+};
+function fill(q){
+  const list = stores.filter(x => !q || (x.name + x.addr + x.id).includes(q));
+  $('selStore').replaceChildren(opt('', list.length ? `選擇門市（${list.length} 間）` : '沒有符合的門市'), ...list.map(x => opt(x.id, `${x.name}門市（${x.id}）`)));
+  $('selStore').disabled = false;
+  if (picked && list.includes(picked)) $('selStore').value = picked.id; else { picked = null; $('picked').hidden = true; }
+}
+$('filter').oninput = e => fill(e.target.value.trim());
+$('selStore').onchange = () => {
+  picked = stores.find(x => x.id === $('selStore').value) || null;
+  $('picker').classList.remove('bad'); $('picked').hidden = !picked;
+  if (picked) $('picked').textContent = `${picked.name}門市，店號 ${picked.id}，${picked.addr}`;
+};
+function setManual(on, t = ''){ manual = on; $('manual').hidden = !on; $('picker').hidden = on; $('pmsg').textContent = t; }
+$('toManual').onclick = () => setManual(true);
+$('toPicker').onclick = () => setManual(false);
+
+/* ===== IG 確認 ===== */
+// 去掉 @、空白；貼整串 IG 網址也能抓出帳號
+const cleanIg = t => t.replace(/\s/g, '').replace(/^(https?:\/\/)?(www\.)?instagram\.com\//i, '').replace(/[/?#].*$/, '').replace(/^@+/, '').toLowerCase();
+const okIg = t => /^[a-z0-9._]{1,30}$/.test(t);
+const igHref = t => `https://www.instagram.com/${t}/`;
+$('ig').addEventListener('input', () => {
+  const t = cleanIg($('ig').value), ok = okIg(t);
+  $('igPeek').hidden = !ok; if (ok) { $('igPeekName').textContent = '@' + t; $('igPeekLink').href = igHref(t); }
+});
+const askIg = t => new Promise(done => {
+  const d = $('igDlg'); let yes = false;
+  $('igDlgName').textContent = '@' + t; $('igDlgLink').href = igHref(t);
+  $('igYes').onclick = () => { yes = true; d.close(); };
+  $('igNo').onclick = () => d.close();
+  d.onclose = () => done(yes);
+  d.showModal();
+});
+
+/* ===== 送出 ===== */
+// 同一份內容重按送出會用同一個編號，試算表只會存一次；內容改過才換新編號
+let lastKey = '', lastId = '';
+function orderIdFor(key){
+  if (key !== lastKey) { lastKey = key; const n = new Uint32Array(1); crypto.getRandomValues(n); lastId = 'CL' + Date.now().toString(36).slice(-6).toUpperCase() + (n[0] % 1296).toString(36).padStart(2, '0').toUpperCase(); }
+  return lastId;
+}
+// 等試算表回覆「存好了」才算成功
+async function sendOrder(d){
+  const order = {'訂單編號':d.orderId, '姓名':d.name, '手機':d.phone, 'IG':d.ig, '7-11 門市':d.store, '店號':d.storeId, '夾燈':d.lamp, 'LED 燈泡':d.bulb,
+    '商品小計':d.subtotal, '合購折抵':d.discount, '運費':d.shipping, '應付金額':d.total, '備註':d.note};
+  const stop = new AbortController(), t = setTimeout(() => stop.abort(), 40000);
+  try {
+    const res = await fetch(S.sheetUrl, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify({campaign:S.campaign, order}), signal:stop.signal});
+    const j = await res.json();
+    if (!j.ok) throw new Error(j.error || 'failed');
+    if (j.orderId !== d.orderId) throw new Error('mismatch');
+  } finally { clearTimeout(t); }
+}
+['name','phone','ig','store','storeId'].forEach(k => $(k).addEventListener('input', () => $('f-' + k).classList.remove('bad')));
+['agree'].forEach(k => $(k).addEventListener('change', () => $('c-' + k).classList.remove('bad')));
+$('form').onsubmit = async e => {
+  e.preventDefault();
+  if (isClosed()) return closeCheck();
+  if (!qty.lamp && !qty.bulb) { $('msg').textContent = '請至少選擇一件商品。'; return; }
+  const v = k => $(k).value.trim(), phone = v('phone').replace(/[\s-]/g, ''), ig = cleanIg(v('ig'));
+  const store = manual ? v('store') : picked ? picked.name + '門市' : '', storeId = manual ? v('storeId') : picked ? picked.id : '';
+  const bad = (id, x) => { $(id).classList.toggle('bad', x); return x; };
+  const fails = [
+    bad('f-name', !v('name')), bad('f-phone', !/^09\d{8}$/.test(phone)), bad('f-ig', !okIg(ig)),
+    manual ? bad('f-store', !store) : bad('picker', !picked), manual && bad('f-storeId', !/^\d{6}$/.test(storeId)),
+    bad('c-agree', !$('agree').checked)
+  ];
+  if (fails.some(Boolean)) {
+    $('msg').textContent = fails.slice(0, 5).some(Boolean) ? '請確認標紅色的欄位。' : '請勾選標紅色的確認事項。';
+    const f = document.querySelector('#form .bad input, #form .bad select'); if (f) f.focus();
+    return;
+  }
+  $('msg').textContent = '';
+  if (!await askIg(ig)) { $('ig').focus(); $('ig').select(); return; }
+  const c = calc(), d = {name:v('name'), phone, ig:'@' + ig, store, storeId,
+    lamp:qty.lamp, bulb:qty.bulb, subtotal:c.list, discount:c.off, shipping:c.ship, total:c.total, note:v('note')};
+  d.orderId = orderIdFor(JSON.stringify(d));
+  $('msg').textContent = ''; $('submit').disabled = true; $('submit').textContent = '送出中…';
+  try {
+    if (live) await sendOrder(d);
+  } catch (err) {
+    $('submit').disabled = false; $('submit').textContent = '送出訂單';
+    if (err.message === 'closed') { $('form').hidden = true; $('closed').hidden = false; $('orderTitle').textContent = '已收單'; return; }
+    $('msg').textContent = `訂單還沒確認存好，請直接再按一次送出（不會重複下單），或私訊 IG @${S.ig}。`; return;
+  }
+  const amt = money(d.total);
+  $('rItems').replaceChildren(...[kv('訂單編號', d.orderId), d.lamp && kv('夾燈', d.lamp + ' 個'), d.bulb && kv('LED 燈泡', d.bulb + ' 個'), ...rows(c)].filter(Boolean));
+  $('rShip').replaceChildren(kv('收件人', d.name), kv('手機', d.phone), kv('IG', d.ig), kv('取貨門市', `${d.store}（${d.storeId}）`));
+  $('bAmt').textContent = amt; $('cpAmt').dataset.v = d.total;
+  $('form').hidden = true; $('done').hidden = false; $('orderTitle').textContent = live ? '訂單已送出' : '訂單完成畫面';
+  $('order').scrollIntoView();
+};
+$('cpAcc').dataset.v = S.bank.account;
+$$('.copy').forEach(b => b.onclick = async () => {
+  try { await navigator.clipboard.writeText(b.dataset.v); }
+  catch (_) { const t = document.createElement('textarea'); t.value = b.dataset.v; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
+  b.textContent = '已複製'; setTimeout(() => b.textContent = '複製', 1500);
+});
+/* 頁面更新時保留填寫中的內容 */
+const keep = ['name','phone','ig','store','storeId','note'], h = window.claude && window.claude.hot;
+if (h && h.snapshot) h.snapshot(() => $('done').hidden ? {qty:{...qty}, v:keep.map(k => $(k).value), agree:$('agree').checked, manual} : {});
+if (h && h.ready) h.ready(d => { if (!d || !d.v) return; Object.assign(qty, d.qty); keep.forEach((k, i) => $(k).value = d.v[i] || ''); $('agree').checked = !!d.agree; if (d.manual) setManual(true); render(); $('ig').dispatchEvent(new Event('input')); });
+})();
+</script>
+</body></html>
