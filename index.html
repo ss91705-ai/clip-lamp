@@ -101,7 +101,7 @@ dialog{width:min(420px,calc(100% - 40px));margin:auto;padding:24px 20px;border:0
 <li><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M10 48h52v13H10z" stroke="#0a0a0a"/><path d="M57 41h30v27H57" stroke="#0a0a0a"/><path d="M84 6l22 22M106 6L84 28"/></svg>不行：只夾到一點邊緣</li></ol>
 <p>燈泡會發燙，點燈中和剛關燈時請勿觸摸。限室內使用。頁面照片為情境示意，掛鉤與網架的照片請勿照樣夾。</p></div>
 </div>
-<div id="limit"><p class="lead">只有 <b id="limN">9</b> 個</p><p class="lead">售完不補貨</p><p id="limLeft"></p></div>
+<div id="limit"><p class="lead"><span id="limT">限量</span> <b id="limN">9</b> 個</p><p class="lead">售完不補貨</p></div>
 <div class="blk price" id="price"><h2>價格與運送</h2><div><dl>
 <div><dt>夾燈</dt><dd><b data-p="lamp"></b><small>附原廠 40W 燈泡</small></dd></div>
 <div><dt>LED 燈泡</dt><dd><b data-p="bulb"></b><small>3.3W，2700K 暖黃光</small></dd></div>
@@ -178,7 +178,7 @@ dialog{width:min(420px,calc(100% - 40px));margin:auto;padding:24px 20px;border:0
 <style>
 #zh{position:relative;margin:0;border:0;background:#fff;padding:56px var(--g) 0}#zh h2{font:900 clamp(44px,13vw,104px)/1 "Noto Sans TC",sans-serif;letter-spacing:-.06em}
 #info figure img{width:100%}#price{background:var(--ice);margin:0 calc(var(--g)*-1);padding:48px var(--g) 56px;--line:#0a0a0a}#price dl>div{border-color:var(--ink)}#price dd b{font:800 34px/1 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.02em}#price .hint,#price small{color:#28323d}#order{padding-top:56px}#sold .lead{margin-top:0}
-#limit{background:#ffc766;color:var(--ink);margin:0 calc(var(--g)*-1);padding:40px var(--g) 36px}#limit .lead{margin:0;font-size:clamp(46px,13.4vw,104px);line-height:1.05}#limit b{font:800 1.75em/.7 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.04em;margin:0 .02em}#limit #limLeft{font-weight:500;font-size:18px;margin-top:16px}#limLeft:empty{display:none}.gone #limit{display:none}
+#limit{background:#ffc766;color:var(--ink);margin:0 calc(var(--g)*-1);padding:40px var(--g) 36px}#limit .lead{margin:0;font-size:clamp(46px,13.4vw,104px);line-height:1.05}#limit b{font:800 1.75em/.7 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.04em;margin:0 .02em}.gone #limit{display:none}
 .btn{background:var(--red);border-color:var(--red);font-weight:500}.btn.ghost{border-color:var(--ink)}
 footer{display:flex;justify-content:space-between;padding:20px var(--g);font-size:14px;background:#fff}footer a{color:inherit}
 </style>
@@ -259,7 +259,7 @@ function showStock(){
   const box = $('pStock');
   box.textContent = left === null ? `限量 ${S.limit} 個` : left > 0 ? `限量 ${S.limit} 個，剩 ${left} 個` : `限量 ${S.limit} 個，已售完`;
   if (left !== null && !isClosed()) $('barOrder').textContent = left > 0 ? 'Order' : 'Sold out';
-  $('limN').textContent = S.limit; $('limLeft').textContent = left > 0 ? `現在還有 ${left} 個` : '';
+  $('limT').textContent = left === null ? '限量' : '剩下'; $('limN').textContent = left === null ? S.limit : left;
 }
 function soldOut(){
   if (!$('done').hidden) return;
@@ -303,6 +303,8 @@ $$('.stepper button').forEach(b => b.onclick = () => { const k = b.dataset.k; qt
 render();
 
 showStock(); loadStock();
+// 客人切回這個分頁時，重新抓一次剩餘數量
+document.addEventListener('visibilitychange', () => { if (!document.hidden && !$('form').hidden && !$('submit').disabled) loadStock(); });
 
 /* ===== 7-11 門市選單 ===== */
 const TOWNS = {
