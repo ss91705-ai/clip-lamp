@@ -2,8 +2,8 @@
 <html lang="zh-Hant-TW"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Smooch 夾燈團購</title>
-<meta name="description" content="日本銀色夾燈 NT$990，加購 LED 燈泡合購折 100。12/29 收單。">
-<meta property="og:title" content="Smooch 夾燈團購"><meta property="og:description" content="日本銀色夾燈 NT$990，12/29 收單"><meta property="og:type" content="website"><meta property="og:url" content="https://ss91705-ai.github.io/clip-lamp/"><meta property="og:image" content="https://ss91705-ai.github.io/clip-lamp/og.jpg">
+<meta name="description" content="日本銀色夾燈 NT$1,350，只有 9 個，售完不補貨。12/29 收單。">
+<meta property="og:title" content="Smooch 夾燈團購"><meta property="og:description" content="NT$1,350，只有 9 個，售完不補貨"><meta property="og:type" content="website"><meta property="og:url" content="https://ss91705-ai.github.io/clip-lamp/"><meta property="og:image" content="https://ss91705-ai.github.io/clip-lamp/og.jpg">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62,800&family=Inter:wght@400;500&family=Noto+Sans+TC:wght@400;500;900&display=swap">
 <style>
@@ -22,7 +22,7 @@ img{display:block}p,h1,h2,h3,figure,dl,dd{margin:0}
 .s .hl{position:absolute;left:12px;color:var(--ice)}.red .hl{color:var(--red)}.b .hl{bottom:16px}.t .hl{top:60px}
 .dim{position:absolute;inset:0;opacity:0;transition:opacity .5s;background:radial-gradient(circle at var(--lx,50%) var(--ly,45%),rgba(255,196,110,.16) 0,rgba(10,6,12,.3) 24vmax,rgba(6,5,10,.93) 52vmax)}.night .dim{opacity:1}@media(max-width:799px){.mir img{position:absolute;top:-26%;height:126%}}@media(min-width:800px){.s img{object-position:50% var(--wy)!important}.board .hl{top:auto;bottom:16px;color:var(--red)}.win .hl{color:var(--red)}}.night .red .hl{color:#ff4a37}
 </style>
-<nav id="bar"><a href="https://smooch.tw" target="_blank" rel="noopener">smooch</a><button type="button" id="sw" aria-pressed="false">Lights off</button><a href="#price">Order</a></nav>
+<nav id="bar"><a href="https://smooch.tw" target="_blank" rel="noopener">smooch</a><button type="button" id="sw" aria-pressed="false">Lights off</button><a href="#limit" id="barOrder">Order</a></nav>
 <main>
 <section class="s ice b" data-x="62" data-y="44" data-k="60"><img src="chair.jpg" style="object-position:83% 50%;--wy:40%" alt="銀色夾燈夾在木窗框上，亮著，照向一張橘棕色單椅"><i class="dim"></i><h1 class="hl"><span>After</span><span>dark</span></h1></section>
 <section class="s red b mir" data-x="66" data-y="46" data-k="64"><img src="mirror.jpg" style="object-position:100% 50%;--wy:42%" alt="夾燈在弧形鏡子旁，夾在牆面木掛鉤上" loading=lazy><i class="dim"></i><h2 class="hl"><span>Look</span><span>at me</span></h2></section>
@@ -35,7 +35,7 @@ img{display:block}p,h1,h2,h3,figure,dl,dd{margin:0}
 <style>
 #last{position:relative;height:100svh;min-height:500px;overflow:hidden;background:var(--ice)}#last .hl{position:absolute;left:12px;top:60px;color:var(--red)}
 #last img{position:absolute;width:min(108vw,84svh);left:54%;bottom:3svh;transform:translateX(-41%) rotate(var(--r,-10deg));transform-origin:62% 55%}
-@media(min-width:800px){#last img{left:72%;width:82svh}}.night #last{background:#0c0a10}
+@media(min-width:800px){#last img{left:72%;width:82svh}}.night #last{background:#0c0a10}.gone #last img{filter:brightness(0);opacity:.92}.gone #last{background:var(--ice)}.gone .red .hl{color:#ff4a37}
 </style>
 <section id="last"><h2 class="hl"><span>Take me</span><span>home</span></h2><img src="lamp.webp" alt="銀色夾燈側面去背圖"></section>
 </main>
@@ -101,10 +101,12 @@ dialog{width:min(420px,calc(100% - 40px));margin:auto;padding:24px 20px;border:0
 <li><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M10 48h52v13H10z" stroke="#0a0a0a"/><path d="M57 41h30v27H57" stroke="#0a0a0a"/><path d="M84 6l22 22M106 6L84 28"/></svg>不行：只夾到一點邊緣</li></ol>
 <p>燈泡會發燙，點燈中和剛關燈時請勿觸摸。限室內使用。頁面照片為情境示意，掛鉤與網架的照片請勿照樣夾。</p></div>
 </div>
+<div id="limit"><p class="lead">只有 <b id="limN">9</b> 個</p><p class="lead">售完不補貨</p><p id="limLeft"></p></div>
 <div class="blk price" id="price"><h2>價格與運送</h2><div><dl>
 <div><dt>夾燈</dt><dd><b data-p="lamp"></b><small>附原廠 40W 燈泡</small></dd></div>
 <div><dt>LED 燈泡</dt><dd><b data-p="bulb"></b><small>3.3W，2700K 暖黃光</small></dd></div>
 <div><dt>合購</dt><dd><b id="pSet"></b><small id="pSetNote"></small></dd></div>
+<div><dt>數量</dt><dd id="pStock"></dd></div>
 <div><dt>運送方式</dt><dd id="pShip"></dd></div>
 <div><dt>收單日</dt><dd id="pDead"></dd></div>
 <div><dt>到貨日</dt><dd id="pLead"></dd></div>
@@ -150,6 +152,7 @@ dialog{width:min(420px,calc(100% - 40px));margin:auto;padding:24px 20px;border:0
       <button class="btn" id="submit" type="submit">送出訂單</button>
     </form>
 
+    <div id="sold" hidden><p class="lead"><span id="soldN"></span> 盞燈，<br>都找到家了。</p><p>謝謝大家，這一批已經全部訂完。這批不會再補貨，有其他問題歡迎私訊 IG <a data-ig></a>。</p></div>
     <p id="closed" hidden>這一團已經收單了，謝謝大家。有問題歡迎私訊 IG <a data-ig></a>。</p>
 
     <div id="done" hidden>
@@ -174,7 +177,8 @@ dialog{width:min(420px,calc(100% - 40px));margin:auto;padding:24px 20px;border:0
 
 <style>
 #zh{position:relative;margin:0;border:0;background:#fff;padding:56px var(--g) 0}#zh h2{font:900 clamp(44px,13vw,104px)/1 "Noto Sans TC",sans-serif;letter-spacing:-.06em}
-#info figure img{width:100%}#price{background:var(--ice);margin:0 calc(var(--g)*-1);padding:48px var(--g) 56px;--line:#0a0a0a}#price dl>div{border-color:var(--ink)}#price dd b{font:800 34px/1 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.02em}#price .hint,#price small{color:#28323d}#order{padding-top:56px}
+#info figure img{width:100%}#price{background:var(--ice);margin:0 calc(var(--g)*-1);padding:48px var(--g) 56px;--line:#0a0a0a}#price dl>div{border-color:var(--ink)}#price dd b{font:800 34px/1 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.02em}#price .hint,#price small{color:#28323d}#order{padding-top:56px}#sold .lead{margin-top:0}
+#limit{background:var(--red);color:#fff;margin:0 calc(var(--g)*-1);padding:40px var(--g) 36px}#limit .lead{margin:0;font-size:clamp(46px,13.4vw,104px);line-height:1.05}#limit b{font:800 1.75em/.7 Archivo,sans-serif;font-stretch:62%;letter-spacing:-.04em;margin:0 .02em}#limit #limLeft{font-weight:500;font-size:18px;margin-top:16px}#limLeft:empty{display:none}.gone #limit{display:none}
 .btn{background:var(--red);border-color:var(--red);font-weight:500}.btn.ghost{border-color:var(--ink)}
 footer{display:flex;justify-content:space-between;padding:20px var(--g);font-size:14px;background:#fff}footer a{color:inherit}
 </style>
@@ -210,9 +214,11 @@ const sw=document.getElementById('sw');sw.onclick=()=>{const n=document.body.cla
 <script>
 // ===== 團購設定：要改價格、運費、截止日，改這裡就好 =====
 window.SHOP = {
-  price: { lamp: 990, bulb: 390 },
+  price: { lamp: 1350, bulb: 390 },
   setOff: 100,          // 夾燈＋燈泡 每組折抵
   shipping: 60,         // 7-11 交貨便運費（每筆訂單）
+  limit: 9,             // 夾燈限量（實際扣庫存看試算表「團購清單」）
+  previewLeft: null,    // 只有預覽版會用到
   maxQty: 10,
   deadline: '2026-12-29T23:59:59+08:00',  // 收單時間（台灣時間）
   leadText: '大約 1 月中。因遇到日本新年假期，到貨後會依序寄出。',
@@ -247,10 +253,37 @@ if (end) {
   const day = `${f({month:'numeric', day:'numeric'})}（${f({weekday:'narrow'})}）`;
   $('pDead').textContent = `${day}${end.toLocaleTimeString('zh-TW', {timeZone:'Asia/Taipei', hour:'2-digit', minute:'2-digit', hour12:false})}`;
 }
+/* 庫存：left 是 null 代表還不知道剩幾個 */
+let left = null;
+function showStock(){
+  const box = $('pStock');
+  box.textContent = left === null ? `限量 ${S.limit} 個` : left > 0 ? `限量 ${S.limit} 個，剩 ${left} 個` : `限量 ${S.limit} 個，已售完`;
+  if (left !== null && !isClosed()) $('barOrder').textContent = left > 0 ? 'Order' : 'Sold out';
+  $('limN').textContent = S.limit; $('limLeft').textContent = left > 0 ? `現在還有 ${left} 個` : '';
+}
+function soldOut(){
+  if (!$('done').hidden) return;
+  document.body.classList.add('gone', 'night'); $('barOrder').href = '#order';
+  $('sw').hidden = true;
+  const set = (h, a) => { h.replaceChildren(...a.map(x => { const s = document.createElement('span'); s.textContent = x; return s; })); };
+  set(document.querySelector('.s .hl'), ['Sold', 'out']); set(document.querySelector('#last .hl'), ['Gone', 'home']);
+  $('soldN').textContent = S.limit; $('form').hidden = true; $('closed').hidden = true; $('sold').hidden = false; $('orderTitle').textContent = '已售完';
+  dispatchEvent(new Event('resize'));
+}
+function setLeft(n){
+  if (!Number.isFinite(n)) return;
+  left = n; showStock();
+  if (left <= 0) soldOut();
+  else if (qty.lamp > left) { qty.lamp = left; render(); } else render();
+}
+async function loadStock(){
+  if (!live) { if (S.previewLeft !== null) setLeft(S.previewLeft); return; }
+  try { const j = await (await fetch(S.sheetUrl + '?campaign=' + encodeURIComponent(S.campaign))).json(); if ('left' in j) setLeft(j.left); } catch (_) {}
+}
 const isClosed = () => end && Date.now() > end.getTime();
 function closeCheck(){
   if (!end || !$('done').hidden) return;
-  if (isClosed()) { $('form').hidden = true; $('closed').hidden = false; $('orderTitle').textContent = '已收單'; }
+  if (isClosed()) { if (!$('sold').hidden) return; $('form').hidden = true; $('closed').hidden = false; $('orderTitle').textContent = '已收單'; }
   else setTimeout(closeCheck, 30000);
 }
 closeCheck();
@@ -260,13 +293,16 @@ const qty = {lamp:1, bulb:0};
 const calc = () => { const list = qty.lamp * S.price.lamp + qty.bulb * S.price.bulb, off = Math.min(qty.lamp, qty.bulb) * S.setOff, ship = list ? S.shipping : 0; return {list, off, ship, total: list - off + ship}; };
 const kv = (a, b, c = '') => { const d = document.createElement('div'), x = document.createElement('span'), y = document.createElement('span'); d.className = 'kv ' + c; x.textContent = a; y.textContent = b; d.append(x, y); return d; };
 const rows = c => [kv('商品小計', money(c.list)), c.off && kv('合購折抵', '−' + money(c.off)), kv('7-11 運費', money(c.ship)), kv('應付金額', money(c.total), 'tot')].filter(Boolean);
+const maxOf = k => k === 'lamp' ? Math.min(S.maxQty, left === null ? S.limit : left) : S.maxQty;
 function render(){
   for (const k in qty) $('q-' + k).textContent = qty[k];
-  $$('.stepper button').forEach(b => b.disabled = +b.dataset.d < 0 ? qty[b.dataset.k] <= 0 : qty[b.dataset.k] >= S.maxQty);
+  $$('.stepper button').forEach(b => b.disabled = +b.dataset.d < 0 ? qty[b.dataset.k] <= 0 : qty[b.dataset.k] >= maxOf(b.dataset.k));
   $('sum').replaceChildren(...rows(calc()));
 }
-$$('.stepper button').forEach(b => b.onclick = () => { const k = b.dataset.k; qty[k] = Math.min(S.maxQty, Math.max(0, qty[k] + +b.dataset.d)); $('msg').textContent = ''; render(); });
+$$('.stepper button').forEach(b => b.onclick = () => { const k = b.dataset.k; qty[k] = Math.min(maxOf(k), Math.max(0, qty[k] + +b.dataset.d)); $('msg').textContent = ''; render(); });
 render();
+
+showStock(); loadStock();
 
 /* ===== 7-11 門市選單 ===== */
 const TOWNS = {
@@ -372,7 +408,8 @@ async function sendOrder(d){
   try {
     const res = await fetch(S.sheetUrl, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify({campaign:S.campaign, order}), signal:stop.signal});
     const j = await res.json();
-    if (!j.ok) throw new Error(j.error || 'failed');
+    if (!j.ok) { const er = new Error(j.error || 'failed'); er.left = j.left; throw er; }
+    if ('left' in j) { left = j.left; showStock(); }
     if (j.orderId !== d.orderId) throw new Error('mismatch');
   } finally { clearTimeout(t); }
 }
@@ -405,6 +442,12 @@ $('form').onsubmit = async e => {
     if (live) await sendOrder(d);
   } catch (err) {
     $('submit').disabled = false; $('submit').textContent = '送出訂單';
+    if (err.message === 'soldout') {
+      setLeft(err.left);
+      $('msg').textContent = err.left > 0 ? `剛剛有人先下單，夾燈只剩 ${err.left} 個，已經幫你調整數量，請確認金額後再送出。這筆還沒成立。` : '';
+      if (err.left <= 0) $('order').scrollIntoView();
+      return;
+    }
     if (err.message === 'closed') { $('form').hidden = true; $('closed').hidden = false; $('orderTitle').textContent = '已收單'; return; }
     $('msg').textContent = `訂單還沒確認存好，請直接再按一次送出（不會重複下單），或私訊 IG @${S.ig}。`; return;
   }
