@@ -2,8 +2,8 @@
 <html lang="zh-Hant-TW"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Smooch 夾燈團購</title>
-<meta name="description" content="日本銀色夾燈 NT$1,350，限量 29 個，售完不補貨。12/29 收單。">
-<meta property="og:title" content="Smooch 夾燈團購"><meta property="og:description" content="NT$1,350，限量 29 個，售完不補貨"><meta property="og:type" content="website"><meta property="og:url" content="https://ss91705-ai.github.io/clip-lamp/"><meta property="og:image" content="https://ss91705-ai.github.io/clip-lamp/og.jpg">
+<meta name="description" content="日本銀色夾燈 NT$1,350，限量 29 個，不保證再補。12/29 收單。">
+<meta property="og:title" content="Smooch 夾燈團購"><meta property="og:description" content="NT$1,350，限量 29 個，不保證再補"><meta property="og:type" content="website"><meta property="og:url" content="https://ss91705-ai.github.io/clip-lamp/"><meta property="og:image" content="https://ss91705-ai.github.io/clip-lamp/og.jpg">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62,800&family=Inter:wght@400;500&family=Noto+Sans+TC:wght@400;500;900&display=swap">
 <style>
@@ -101,7 +101,7 @@ dialog{width:min(420px,calc(100% - 40px));margin:auto;padding:24px 20px;border:0
 <li><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M10 48h52v13H10z" stroke="#0a0a0a"/><path d="M57 41h30v27H57" stroke="#0a0a0a"/><path d="M84 6l22 22M106 6L84 28"/></svg>不行：只夾到一點邊緣</li></ol>
 <p>燈泡會發燙，點燈中和剛關燈時請勿觸摸。限室內使用。頁面照片為情境示意，掛鉤與網架的照片請勿照樣夾。</p></div>
 </div>
-<div id="limit"><p class="lead"><span id="limT">限量</span> <b id="limN">29</b> 個</p><p class="lead">售完不補貨</p></div>
+<div id="limit"><p class="lead"><span id="limT">限量</span> <b id="limN">29</b> 個</p><p class="lead">不保證再補</p></div>
 <div class="blk price" id="price"><h2>價格與運送</h2><div><dl>
 <div><dt>夾燈</dt><dd><b data-p="lamp"></b><small>附原廠 40W 燈泡</small></dd></div>
 <div><dt>LED 燈泡</dt><dd><b data-p="bulb"></b><small>3.3W，2700K 暖黃光</small></dd></div>
@@ -152,7 +152,7 @@ dialog{width:min(420px,calc(100% - 40px));margin:auto;padding:24px 20px;border:0
       <button class="btn" id="submit" type="submit">送出訂單</button>
     </form>
 
-    <div id="sold" hidden><p class="lead"><span id="soldN"></span> 盞燈，<br>都找到家了。</p><p>謝謝大家，這一批已經全部訂完。這批不會再補貨，有其他問題歡迎私訊 IG <a data-ig></a>。</p></div>
+    <div id="sold" hidden><p class="lead"><span id="soldN"></span> 盞燈，<br>都找到家了。</p><p>謝謝大家，這一批已經全部訂完，不保證再補。有其他問題歡迎私訊 IG <a data-ig></a>。</p></div>
     <p id="closed" hidden>這一團已經收單了，謝謝大家。有問題歡迎私訊 IG <a data-ig></a>。</p>
 
     <div id="done" hidden>
@@ -239,7 +239,7 @@ const money = n => 'NT$' + n.toLocaleString('en-US');
 $$('[data-p]').forEach(e => e.textContent = money(S.price[e.dataset.p]));
 $('pSet').textContent = money(S.price.lamp + S.price.bulb - S.setOff);
 $('pSetNote').textContent = `夾燈＋LED 燈泡，每組折 ${S.setOff} 元`;
-$('pShip').textContent = `7-11 交貨便，每筆訂單運費 ${S.shipping} 元`;
+$('pShip').textContent = `7-11 交貨便，每筆 ${S.shipping} 元`;
 $('pLead').textContent = S.leadText;
 $('pDead').textContent = '待公布';
 $$('[data-ig]').forEach(a => { a.href = `https://www.instagram.com/${S.ig}/`; a.target = '_blank'; a.rel = 'noopener'; a.textContent = '@' + S.ig; });
@@ -257,7 +257,7 @@ if (end) {
 let left = null;
 function showStock(){
   const box = $('pStock');
-  box.textContent = left === null ? `限量 ${S.limit} 個` : left > 0 ? `限量 ${S.limit} 個，剩 ${left} 個` : `限量 ${S.limit} 個，已售完`;
+  box.textContent = left === null || (left > 0 && isClosed()) ? `限量 ${S.limit} 個` : left > 0 ? `限量 ${S.limit} 個，剩 ${left} 個` : `限量 ${S.limit} 個，已售完`;
   if (left !== null && !isClosed()) $('barOrder').textContent = left > 0 ? 'Order' : 'Sold out';
   $('limT').textContent = left === null ? '限量' : '剩下'; $('limN').textContent = left === null ? S.limit : left;
 }
@@ -283,7 +283,7 @@ async function loadStock(){
 const isClosed = () => end && Date.now() > end.getTime();
 function closeCheck(){
   if (!end || !$('done').hidden) return;
-  if (isClosed()) { if (!$('sold').hidden) return; $('form').hidden = true; $('closed').hidden = false; $('orderTitle').textContent = '已收單'; }
+  if (isClosed()) { if (!$('sold').hidden) return; $('form').hidden = true; $('closed').hidden = false; $('orderTitle').textContent = '已收單'; $('limit').hidden = true; $('barOrder').textContent = 'Closed'; $('barOrder').href = '#order'; showStock(); }
   else setTimeout(closeCheck, 30000);
 }
 closeCheck();
